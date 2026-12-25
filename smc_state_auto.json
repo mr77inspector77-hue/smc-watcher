@@ -2,52 +2,62 @@
   "THYAO": {
     "veri_sorunu": false,
     "veri_yas_dk": 15,
-    "durum": "NOTR",
-    "skor": 42,
-    "fiyat": 339.5,
+    "durum": "LONG_HAZIRLIK",
+    "skor": 62,
+    "fiyat": 336.75,
     "yon": "BULLISH",
-    "kurulum": "HEDEF YOK",
-    "plan": null,
+    "kurulum": "BEKLEMEDE",
+    "plan": {
+      "giris": 336.0,
+      "stop": 333.60714285714283,
+      "hedef": 344.75,
+      "rr": 3.66
+    },
     "bolge": "PREMIUM",
-    "eq": 293.4749984741211,
+    "eq": 293.9749984741211,
     "aralik": [
-      242.1999969482422,
+      243.1999969482422,
       344.75
     ],
-    "zaman_utc": "2026-12-24 14:26 UTC",
-    "guncelleme": "2026-12-24 14:41:12 UTC"
+    "zaman_utc": "2026-12-25 14:18 UTC",
+    "guncelleme": "2026-12-25 14:33:50 UTC"
   },
   "ASELS": {
     "veri_sorunu": false,
     "veri_yas_dk": 15,
     "durum": "NOTR",
     "skor": 42,
-    "fiyat": 364.75,
+    "fiyat": 364.5,
     "yon": "BULLISH",
-    "kurulum": "HEDEF YOK",
-    "plan": null,
+    "kurulum": "RR YETERSIZ (1.2)",
+    "plan": {
+      "giris": 363.75,
+      "stop": 360.51785714285717,
+      "hedef": 367.5,
+      "rr": 1.16
+    },
     "bolge": "PREMIUM",
     "eq": 339.25,
     "aralik": [
       311.0,
       367.5
     ],
-    "zaman_utc": "2026-12-24 14:26 UTC",
-    "guncelleme": "2026-12-24 14:41:13 UTC"
+    "zaman_utc": "2026-12-25 14:18 UTC",
+    "guncelleme": "2026-12-25 14:33:51 UTC"
   },
   "AKBNK": {
     "veri_sorunu": false,
     "veri_yas_dk": 15,
     "durum": "LONG_HAZIRLIK",
-    "skor": 52,
-    "fiyat": 58.95000076293945,
+    "skor": 58,
+    "fiyat": 58.900001525878906,
     "yon": "BULLISH",
-    "kurulum": "RR YETERSIZ (0.6)",
+    "kurulum": "BEKLEMEDE",
     "plan": {
-      "giris": 58.95000076293945,
-      "stop": 57.98749841962542,
-      "hedef": 59.5,
-      "rr": 0.57
+      "giris": 57.79999923706055,
+      "stop": 57.02767719541277,
+      "hedef": 59.45000076293945,
+      "rr": 2.14
     },
     "bolge": "DISCOUNT",
     "eq": 63.42499923706055,
@@ -55,15 +65,15 @@
       55.0,
       71.8499984741211
     ],
-    "zaman_utc": "2026-12-24 14:26 UTC",
-    "guncelleme": "2026-12-24 14:41:14 UTC"
+    "zaman_utc": "2026-12-25 14:18 UTC",
+    "guncelleme": "2026-12-25 14:33:52 UTC"
   },
   "ASTOR": {
     "veri_sorunu": false,
     "veri_yas_dk": 15,
     "durum": "LONG_YOK",
     "skor": 0,
-    "fiyat": 128.8000030517578,
+    "fiyat": 127.5,
     "yon": "BEARISH",
     "kurulum": "SHORT YON — BIST'te yalniz long alinir, atlandi",
     "plan": null,
@@ -73,8 +83,8 @@
       118.30000305175781,
       179.60000610351562
     ],
-    "zaman_utc": "2026-12-24 14:26 UTC",
-    "guncelleme": "2026-12-24 14:41:15 UTC"
+    "zaman_utc": "2026-12-25 14:18 UTC",
+    "guncelleme": "2026-12-25 14:33:52 UTC"
   },
   "YKBNK": {
     "veri_sorunu": false,
@@ -91,15 +101,15 @@
       30.5,
       39.119998931884766
     ],
-    "zaman_utc": "2026-12-24 14:26 UTC",
-    "guncelleme": "2026-12-24 14:41:16 UTC"
+    "zaman_utc": "2026-12-25 14:18 UTC",
+    "guncelleme": "2026-12-25 14:33:53 UTC"
   },
   "TUPRS": {
     "veri_sorunu": false,
     "veri_yas_dk": 15,
     "durum": "NOTR",
     "skor": 0,
-    "fiyat": 348.25,
+    "fiyat": 345.5,
     "yon": "RANGE",
     "kurulum": "YON YOK",
     "plan": null,
@@ -109,15 +119,15 @@
       313.25,
       364.5
     ],
-    "zaman_utc": "2026-12-24 14:26 UTC",
-    "guncelleme": "2026-12-24 14:41:16 UTC"
+    "zaman_utc": "2026-12-25 14:18 UTC",
+    "guncelleme": "2026-12-25 14:33:53 UTC"
   },
   "ISCTR": {
     "veri_sorunu": false,
     "veri_yas_dk": 15,
     "durum": "LONG_YOK",
     "skor": 0,
-    "fiyat": 12.979999542236328,
+    "fiyat": 13.4399995803833,
     "yon": "BEARISH",
     "kurulum": "SHORT YON — BIST'te yalniz long alinir, atlandi",
     "plan": null,
@@ -127,15 +137,15 @@
       10.949999809265137,
       13.84000015258789
     ],
-    "zaman_utc": "2026-12-24 14:26 UTC",
-    "guncelleme": "2026-12-24 14:41:17 UTC"
+    "zaman_utc": "2026-12-25 14:18 UTC",
+    "guncelleme": "2026-12-25 14:33:54 UTC"
   },
   "EREGL": {
     "veri_sorunu": false,
     "veri_yas_dk": 15,
     "durum": "LONG_YOK",
     "skor": 0,
-    "fiyat": 31.520000457763672,
+    "fiyat": 31.18000030517578,
     "yon": "BEARISH",
     "kurulum": "SHORT YON — BIST'te yalniz long alinir, atlandi",
     "plan": null,
@@ -145,15 +155,15 @@
       28.6200008392334,
       33.65999984741211
     ],
-    "zaman_utc": "2026-12-24 14:26 UTC",
-    "guncelleme": "2026-12-24 14:41:18 UTC"
+    "zaman_utc": "2026-12-25 14:18 UTC",
+    "guncelleme": "2026-12-25 14:33:55 UTC"
   },
   "KCHOL": {
     "veri_sorunu": false,
     "veri_yas_dk": 15,
     "durum": "NOTR",
     "skor": 0,
-    "fiyat": 180.1999969482422,
+    "fiyat": 179.8000030517578,
     "yon": "RANGE",
     "kurulum": "YON YOK",
     "plan": null,
@@ -163,22 +173,22 @@
       177.8000030517578,
       214.3000030517578
     ],
-    "zaman_utc": "2026-12-24 14:26 UTC",
-    "guncelleme": "2026-12-24 14:41:19 UTC"
+    "zaman_utc": "2026-12-25 14:18 UTC",
+    "guncelleme": "2026-12-25 14:33:56 UTC"
   },
   "BIMAS": {
     "veri_sorunu": false,
     "veri_yas_dk": 15,
-    "durum": "LONG_HAZIRLIK",
-    "skor": 55,
-    "fiyat": 393.0,
+    "durum": "NOTR",
+    "skor": 35,
+    "fiyat": 392.75,
     "yon": "BULLISH",
-    "kurulum": "BEKLEMEDE",
+    "kurulum": "RR YETERSIZ (1.9)",
     "plan": {
-      "giris": 392.5,
-      "stop": 391.29464285714283,
-      "hedef": 399.75,
-      "rr": 6.01
+      "giris": 388.0,
+      "stop": 383.88839285714283,
+      "hedef": 395.75,
+      "rr": 1.88
     },
     "bolge": "PREMIUM",
     "eq": 375.625,
@@ -186,38 +196,38 @@
       347.25,
       404.0
     ],
-    "zaman_utc": "2026-12-24 14:26 UTC",
-    "guncelleme": "2026-12-24 14:41:20 UTC"
+    "zaman_utc": "2026-12-25 14:18 UTC",
+    "guncelleme": "2026-12-25 14:33:56 UTC"
   },
   "GARAN": {
     "veri_sorunu": false,
     "veri_yas_dk": 15,
     "durum": "LONG_HAZIRLIK",
-    "skor": 55,
-    "fiyat": 140.8000030517578,
+    "skor": 65,
+    "fiyat": 139.89999389648438,
     "yon": "BULLISH",
     "kurulum": "BEKLEMEDE",
     "plan": {
       "giris": 138.0,
-      "stop": 137.07500376020158,
-      "hedef": 143.3000030517578,
-      "rr": 5.73
+      "stop": 137.16071810041154,
+      "hedef": 142.1999969482422,
+      "rr": 5.0
     },
-    "bolge": "PREMIUM",
+    "bolge": "DISCOUNT",
     "eq": 140.64999771118164,
     "aralik": [
       124.0999984741211,
       157.1999969482422
     ],
-    "zaman_utc": "2026-12-24 14:26 UTC",
-    "guncelleme": "2026-12-24 14:41:21 UTC"
+    "zaman_utc": "2026-12-25 14:18 UTC",
+    "guncelleme": "2026-12-25 14:33:57 UTC"
   },
   "SAHOL": {
     "veri_sorunu": false,
     "veri_yas_dk": 15,
     "durum": "LONG_YOK",
     "skor": 0,
-    "fiyat": 74.55000305175781,
+    "fiyat": 74.5,
     "yon": "BEARISH",
     "kurulum": "SHORT YON — BIST'te yalniz long alinir, atlandi",
     "plan": null,
@@ -227,15 +237,15 @@
       72.0999984741211,
       88.94999694824219
     ],
-    "zaman_utc": "2026-12-24 14:26 UTC",
-    "guncelleme": "2026-12-24 14:41:21 UTC"
+    "zaman_utc": "2026-12-25 14:18 UTC",
+    "guncelleme": "2026-12-25 14:33:58 UTC"
   },
   "TCELL": {
     "veri_sorunu": false,
-    "veri_yas_dk": 16,
+    "veri_yas_dk": 15,
     "durum": "LONG_YOK",
     "skor": 0,
-    "fiyat": 81.05000305175781,
+    "fiyat": 80.3499984741211,
     "yon": "BEARISH",
     "kurulum": "SHORT YON — BIST'te yalniz long alinir, atlandi",
     "plan": null,
@@ -245,17 +255,17 @@
       75.1500015258789,
       99.0
     ],
-    "zaman_utc": "2026-12-24 14:25 UTC",
-    "guncelleme": "2026-12-24 14:41:22 UTC"
+    "zaman_utc": "2026-12-25 14:18 UTC",
+    "guncelleme": "2026-12-25 14:33:58 UTC"
   },
   "EKGYO": {
     "veri_sorunu": false,
     "veri_yas_dk": 15,
-    "durum": "NOTR",
+    "durum": "LONG_YOK",
     "skor": 0,
-    "fiyat": 14.579999923706055,
-    "yon": "RANGE",
-    "kurulum": "YON YOK",
+    "fiyat": 14.529999732971191,
+    "yon": "BEARISH",
+    "kurulum": "SHORT YON — BIST'te yalniz long alinir, atlandi",
     "plan": null,
     "bolge": "DISCOUNT",
     "eq": 16.664999961853027,
@@ -263,8 +273,8 @@
       14.34000015258789,
       18.989999771118164
     ],
-    "zaman_utc": "2026-12-24 14:26 UTC",
-    "guncelleme": "2026-12-24 14:41:23 UTC"
+    "zaman_utc": "2026-12-25 14:18 UTC",
+    "guncelleme": "2026-12-25 14:33:59 UTC"
   },
   "SASA": {
     "veri_sorunu": false,
@@ -281,33 +291,33 @@
       1.2200000286102295,
       1.7100000381469727
     ],
-    "zaman_utc": "2026-12-24 14:26 UTC",
-    "guncelleme": "2026-12-24 14:41:24 UTC"
+    "zaman_utc": "2026-12-25 14:18 UTC",
+    "guncelleme": "2026-12-25 14:34:00 UTC"
   },
   "KRDMD": {
     "veri_sorunu": false,
     "veri_yas_dk": 15,
     "durum": "NOTR",
     "skor": 0,
-    "fiyat": 33.70000076293945,
+    "fiyat": 32.220001220703125,
     "yon": "RANGE",
     "kurulum": "YON YOK",
     "plan": null,
     "bolge": "DISCOUNT",
-    "eq": 37.31999969482422,
+    "eq": 36.80999946594238,
     "aralik": [
-      33.18000030517578,
+      32.15999984741211,
       41.459999084472656
     ],
-    "zaman_utc": "2026-12-24 14:26 UTC",
-    "guncelleme": "2026-12-24 14:41:25 UTC"
+    "zaman_utc": "2026-12-25 14:18 UTC",
+    "guncelleme": "2026-12-25 14:34:00 UTC"
   },
   "TTKOM": {
     "veri_sorunu": false,
     "veri_yas_dk": 15,
     "durum": "NOTR",
     "skor": 0,
-    "fiyat": 40.959999084472656,
+    "fiyat": 40.720001220703125,
     "yon": "RANGE",
     "kurulum": "YON YOK",
     "plan": null,
@@ -317,17 +327,17 @@
       39.84000015258789,
       52.150001525878906
     ],
-    "zaman_utc": "2026-12-24 14:26 UTC",
-    "guncelleme": "2026-12-24 14:41:26 UTC"
+    "zaman_utc": "2026-12-25 14:19 UTC",
+    "guncelleme": "2026-12-25 14:34:01 UTC"
   },
   "PETKM": {
     "veri_sorunu": false,
     "veri_yas_dk": 15,
     "durum": "NOTR",
-    "skor": 32,
-    "fiyat": 14.770000457763672,
-    "yon": "BULLISH",
-    "kurulum": "BOLGE YOK (yeterli genislikte)",
+    "skor": 0,
+    "fiyat": 14.869999885559082,
+    "yon": "RANGE",
+    "kurulum": "YON YOK",
     "plan": null,
     "bolge": "DISCOUNT",
     "eq": 16.09500026702881,
@@ -335,22 +345,22 @@
       14.100000381469727,
       18.09000015258789
     ],
-    "zaman_utc": "2026-12-24 14:26 UTC",
-    "guncelleme": "2026-12-24 14:41:26 UTC"
+    "zaman_utc": "2026-12-25 14:18 UTC",
+    "guncelleme": "2026-12-25 14:34:02 UTC"
   },
   "SISE": {
     "veri_sorunu": false,
     "veri_yas_dk": 15,
     "durum": "LONG_HAZIRLIK",
-    "skor": 72,
-    "fiyat": 30.8799991607666,
+    "skor": 58,
+    "fiyat": 31.18000030517578,
     "yon": "BULLISH",
     "kurulum": "BEKLEMEDE",
     "plan": {
-      "giris": 30.299999237060547,
-      "stop": 30.00321367808751,
-      "hedef": 31.760000228881836,
-      "rr": 4.92
+      "giris": 31.059999465942383,
+      "stop": 30.901786259242467,
+      "hedef": 31.479999542236328,
+      "rr": 2.65
     },
     "bolge": "DISCOUNT",
     "eq": 33.040000915527344,
@@ -358,15 +368,15 @@
       29.360000610351562,
       36.720001220703125
     ],
-    "zaman_utc": "2026-12-24 14:26 UTC",
-    "guncelleme": "2026-12-24 14:41:31 UTC"
+    "zaman_utc": "2026-12-25 14:18 UTC",
+    "guncelleme": "2026-12-25 14:34:03 UTC"
   },
   "FROTO": {
     "veri_sorunu": false,
     "veri_yas_dk": 15,
     "durum": "NOTR",
     "skor": 0,
-    "fiyat": 60.75,
+    "fiyat": 60.599998474121094,
     "yon": "RANGE",
     "kurulum": "YON YOK",
     "plan": null,
@@ -376,15 +386,15 @@
       59.650001525878906,
       76.80000305175781
     ],
-    "zaman_utc": "2026-12-24 14:26 UTC",
-    "guncelleme": "2026-12-24 14:41:31 UTC"
+    "zaman_utc": "2026-12-25 14:18 UTC",
+    "guncelleme": "2026-12-25 14:34:03 UTC"
   },
   "PGSUS": {
     "veri_sorunu": false,
     "veri_yas_dk": 15,
     "durum": "NOTR",
     "skor": 0,
-    "fiyat": 164.89999389648438,
+    "fiyat": 163.39999389648438,
     "yon": "RANGE",
     "kurulum": "YON YOK",
     "plan": null,
@@ -394,15 +404,15 @@
       114.5999984741211,
       172.6999969482422
     ],
-    "zaman_utc": "2026-12-24 14:26 UTC",
-    "guncelleme": "2026-12-24 14:41:32 UTC"
+    "zaman_utc": "2026-12-25 14:18 UTC",
+    "guncelleme": "2026-12-25 14:34:04 UTC"
   },
   "HALKB": {
     "veri_sorunu": false,
     "veri_yas_dk": 15,
     "durum": "LONG_YOK",
     "skor": 0,
-    "fiyat": 38.5,
+    "fiyat": 38.939998626708984,
     "yon": "BEARISH",
     "kurulum": "SHORT YON — BIST'te yalniz long alinir, atlandi",
     "plan": null,
@@ -412,40 +422,45 @@
       34.619998931884766,
       44.380001068115234
     ],
-    "zaman_utc": "2026-12-24 14:26 UTC",
-    "guncelleme": "2026-12-24 14:41:33 UTC"
+    "zaman_utc": "2026-12-25 14:19 UTC",
+    "guncelleme": "2026-12-25 14:34:05 UTC"
   },
   "MGROS": {
     "veri_sorunu": false,
     "veri_yas_dk": 15,
-    "durum": "NOTR",
-    "skor": 0,
-    "fiyat": 404.75,
-    "yon": "RANGE",
-    "kurulum": "YON YOK",
-    "plan": null,
+    "durum": "LONG_HAZIRLIK",
+    "skor": 54,
+    "fiyat": 403.25,
+    "yon": "BULLISH",
+    "kurulum": "BEKLEMEDE",
+    "plan": {
+      "giris": 393.25,
+      "stop": 391.3482142857143,
+      "hedef": 408.25,
+      "rr": 7.89
+    },
     "bolge": "DISCOUNT",
     "eq": 437.625,
     "aralik": [
       382.75,
       492.5
     ],
-    "zaman_utc": "2026-12-24 14:26 UTC",
-    "guncelleme": "2026-12-24 14:41:34 UTC"
+    "zaman_utc": "2026-12-25 14:19 UTC",
+    "guncelleme": "2026-12-25 14:34:05 UTC"
   },
   "HEKTS": {
     "veri_sorunu": false,
     "veri_yas_dk": 15,
     "durum": "LONG_HAZIRLIK",
-    "skor": 65,
-    "fiyat": 1.4800000190734863,
+    "skor": 45,
+    "fiyat": 1.4600000381469727,
     "yon": "BULLISH",
-    "kurulum": "BEKLEMEDE",
+    "kurulum": "RR YETERSIZ (0.9)",
     "plan": {
       "giris": 1.4600000381469727,
-      "stop": 1.4455357662269048,
-      "hedef": 1.5099999904632568,
-      "rr": 3.46
+      "stop": 1.4262499511241913,
+      "hedef": 1.4900000095367432,
+      "rr": 0.89
     },
     "bolge": "DISCOUNT",
     "eq": 1.6399999856948853,
@@ -453,33 +468,38 @@
       1.3600000143051147,
       1.9199999570846558
     ],
-    "zaman_utc": "2026-12-24 14:26 UTC",
-    "guncelleme": "2026-12-24 14:41:35 UTC"
+    "zaman_utc": "2026-12-25 14:18 UTC",
+    "guncelleme": "2026-12-25 14:34:06 UTC"
   },
   "TOASO": {
     "veri_sorunu": false,
-    "veri_yas_dk": 16,
-    "durum": "NOTR",
-    "skor": 42,
-    "fiyat": 290.75,
+    "veri_yas_dk": 15,
+    "durum": "LONG_SINYAL",
+    "skor": 75,
+    "fiyat": 285.5,
     "yon": "BULLISH",
-    "kurulum": "HEDEF YOK",
-    "plan": null,
+    "kurulum": "BOLGEDE — GIRIS SARTLARI TAMAM",
+    "plan": {
+      "giris": 285.5,
+      "stop": 284.51339285714283,
+      "hedef": 296.5,
+      "rr": 11.15
+    },
     "bolge": "PREMIUM",
     "eq": 253.0500030517578,
     "aralik": [
       209.60000610351562,
       296.5
     ],
-    "zaman_utc": "2026-12-24 14:25 UTC",
-    "guncelleme": "2026-12-24 14:41:36 UTC"
+    "zaman_utc": "2026-12-25 14:18 UTC",
+    "guncelleme": "2026-12-25 14:34:07 UTC"
   },
   "VAKBN": {
     "veri_sorunu": false,
     "veri_yas_dk": 15,
     "durum": "LONG_YOK",
     "skor": 0,
-    "fiyat": 26.799999237060547,
+    "fiyat": 26.600000381469727,
     "yon": "BEARISH",
     "kurulum": "SHORT YON — BIST'te yalniz long alinir, atlandi",
     "plan": null,
@@ -489,15 +509,15 @@
       25.959999084472656,
       34.36000061035156
     ],
-    "zaman_utc": "2026-12-24 14:26 UTC",
-    "guncelleme": "2026-12-24 14:41:37 UTC"
+    "zaman_utc": "2026-12-25 14:19 UTC",
+    "guncelleme": "2026-12-25 14:34:08 UTC"
   },
   "GUBRF": {
     "veri_sorunu": false,
-    "veri_yas_dk": 16,
+    "veri_yas_dk": 15,
     "durum": "LONG_YOK",
     "skor": 0,
-    "fiyat": 261.25,
+    "fiyat": 258.75,
     "yon": "BEARISH",
     "kurulum": "SHORT YON — BIST'te yalniz long alinir, atlandi",
     "plan": null,
@@ -507,15 +527,15 @@
       244.3000030517578,
       309.25
     ],
-    "zaman_utc": "2026-12-24 14:25 UTC",
-    "guncelleme": "2026-12-24 14:41:37 UTC"
+    "zaman_utc": "2026-12-25 14:19 UTC",
+    "guncelleme": "2026-12-25 14:34:09 UTC"
   },
   "TAVHL": {
     "veri_sorunu": false,
     "veri_yas_dk": 15,
     "durum": "NOTR",
     "skor": 0,
-    "fiyat": 281.75,
+    "fiyat": 283.25,
     "yon": "RANGE",
     "kurulum": "YON YOK",
     "plan": null,
@@ -525,33 +545,38 @@
       245.89999389648438,
       311.0
     ],
-    "zaman_utc": "2026-12-24 14:26 UTC",
-    "guncelleme": "2026-12-24 14:41:38 UTC"
+    "zaman_utc": "2026-12-25 14:19 UTC",
+    "guncelleme": "2026-12-25 14:34:09 UTC"
   },
   "ENKAI": {
     "veri_sorunu": false,
     "veri_yas_dk": 15,
-    "durum": "NOTR",
-    "skor": 0,
-    "fiyat": 78.75,
-    "yon": "RANGE",
-    "kurulum": "YON YOK",
-    "plan": null,
+    "durum": "LONG_SINYAL",
+    "skor": 78,
+    "fiyat": 78.8499984741211,
+    "yon": "BULLISH",
+    "kurulum": "BOLGEDE — GIRIS SARTLARI TAMAM",
+    "plan": {
+      "giris": 78.8499984741211,
+      "stop": 78.67053617749896,
+      "hedef": 80.0,
+      "rr": 6.41
+    },
     "bolge": "DISCOUNT",
     "eq": 79.3499984741211,
     "aralik": [
       74.5999984741211,
       84.0999984741211
     ],
-    "zaman_utc": "2026-12-24 14:26 UTC",
-    "guncelleme": "2026-12-24 14:41:39 UTC"
+    "zaman_utc": "2026-12-25 14:18 UTC",
+    "guncelleme": "2026-12-25 14:34:10 UTC"
   },
   "BRSAN": {
     "veri_sorunu": false,
-    "veri_yas_dk": 16,
+    "veri_yas_dk": 15,
     "durum": "LONG_YOK",
     "skor": 0,
-    "fiyat": 670.0,
+    "fiyat": 675.0,
     "yon": "BEARISH",
     "kurulum": "SHORT YON — BIST'te yalniz long alinir, atlandi",
     "plan": null,
@@ -561,7 +586,7 @@
       601.5,
       710.0
     ],
-    "zaman_utc": "2026-12-24 14:26 UTC",
-    "guncelleme": "2026-12-24 14:41:40 UTC"
+    "zaman_utc": "2026-12-25 14:19 UTC",
+    "guncelleme": "2026-12-25 14:34:11 UTC"
   }
 }
